@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!--En el head ponemos nuestro charset y ponemos un titulo de nuestra pagina, además de la referencia al css-->
+    <meta charset="UTF-8">
+    <title>Ejercicio Selectores CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--Aquí creamos la cabecera de nuestra página con las referencias a nuestras otras secciones-->
+    <header>
+        <h1>Ejemplo de CSS</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#tabla">Tabla</a></li>
+                <li><a href="#formulario">Formulario</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Sección de inicio donde explicamos la página-->
+    <section id="inicio">
+        <h2>Bienvenido a mi ejemplo</h2>
+        <p>
+            En este ejemplo crearemos un codigo html a partir de un codigo css.
+        </p>
+    </section>
+    <!--Sección con nuestra tabla de ejemplo, con un cuerpo que es la cabecera y otro que es el cuerpo-->
+    <section id="tabla">
+        <h2>Ejemplo de Tabla</h2>
+        <table>
+            <caption>Lista de Estudiantes</caption>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Curso</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Adrián</td>
+                    <td>21</td>
+                    <td>Desarrollo de Aplicaciones Multiplataforma</td>
+                </tr>
+                <tr>
+                    <td>Carlos</td>
+                    <td>22</td>
+                    <td>Diseño Gráfico</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!--En esta ultima sección hacemos un mini formulario en el que cogemos unos datos basicos.-->
+    
+    <section id="formulario">
+        <h2>Formulario de Contacto</h2>
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com">
+
+            <label for="asunto">Asunto:</label>
+            <select id="asunto" name="asunto">
+                <option value="consulta">Consulta</option>
+                <option value="sugerencia">Sugerencia</option>
+            </select>
+            <label for="mensaje">Comentario:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu comentario"></textarea>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025</p>
+    </footer>
+
+</body>
+</html>
